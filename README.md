@@ -1,4 +1,4 @@
-# Foundation Model for Single-Cell Cytometry Data
+# Geometric Deep Learning and Explainable AI for Single-Cell Cytometry Data
 
 This repository contains my Pre-thesis report on Geometric Deep Learning and Explainable AI for single-cell cytometry data.
 
